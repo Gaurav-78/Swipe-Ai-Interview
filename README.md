@@ -1,46 +1,114 @@
-# Getting Started with Create React App
+🚀 Swipe AI-Powered Interview Assistant
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An AI-powered interview assistant built with React + Hugging Face.
+It simulates a real interview environment with automated resume parsing, timed AI-generated questions, scoring, and an interviewer dashboard.
 
-## Available Scripts
+📌 Features
 
-In the project directory, you can run:
+Resume Upload (PDF/DOCX) → Extracts Name, Email, Phone automatically.
 
-### `npm start`
+Missing Fields Handling → Chatbot prompts for any missing info before starting.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+AI-Generated Questions
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+6 total questions: 2 Easy → 2 Medium → 2 Hard.
 
-### `npm test`
+Dynamic question generation using Hugging Face.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Timers Per Question
 
-### `npm run build`
+Easy: 20s
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Medium: 60s
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Hard: 120s
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Auto-submit when timer ends.
 
-### `npm run eject`
+AI Answer Evaluation
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+Hugging Face evaluates each answer.
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Provides score + feedback.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Final Summary
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+AI generates a short report + total score for each candidate.
 
-## Learn More
+Dual Tabs UI
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Interviewee → Chatbot flow, resume upload, questions, and progress.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Interviewer Dashboard → Candidate list, scores, chat history, AI summary.
+
+Search + sort functionality.
+
+Persistence
+
+All data stored locally with redux-persist.
+
+Closing/reopening browser restores progress.
+
+“Welcome Back” modal for unfinished sessions.
+
+Clean Modern UI
+
+Built with Ant Design components + custom chat bubbles.
+
+🛠 Tech Stack
+
+Frontend: React, Redux Toolkit, Redux Persist, Ant Design
+
+Backend/AI: openai
+
+File Parsing: pdf-parse, mammoth (for DOCX)
+
+Deployment: Vercel 
+
+⚙️ Setup Instructions (Run Locally)
+
+Clone the repo
+
+git remote add origin https://github.com/Gaurav-78/Swipe-Ai-Interview.git
+cd swipe-ai-interview
+
+
+Install dependencies
+
+npm install
+
+
+Set up environment variables
+
+Create a .env file in root:
+
+REACT_APP_OPENAI_API_KEY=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
+
+
+Run development server
+
+npm start
+
+
+App runs on 👉 http://localhost:3000/
+
+Build for production
+
+npm run build
+
+🌍 Deployment
+
+Live Demo: https://swipe-ai-interview-teal.vercel.app/
+
+)
+
+🎥 Demo Video
+
+Watch a 2–5 minute demo video here:
+👉 Demo Video Link
+
+https://drive.google.com/file/d/1XsqPYF0gHsUVNT8ApI1VUy1UbBWc0qF3/view?usp=sharing
+
+📄 License
+
+This project is for Swipe Internship Assessment. Free to use for educational/demo purposes.
